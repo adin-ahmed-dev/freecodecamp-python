@@ -25,7 +25,7 @@ My practice projects from the [freeCodeCamp](https://www.freecodecamp.org/) Pyth
 ## How to run any project
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/freecodecamp-python.git
+git clone https://github.com/adin-ahmed-dev/freecodecamp-python.git
 cd freecodecamp-python/project-folder-name
 python main.py
 ```
